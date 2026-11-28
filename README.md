@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="#projetos">Projetos</a> ·
+  <a href="#atividade-e-linguagens">Atividade</a> ·
   <a href="#ferramentas">Ferramentas</a> ·
   <a href="https://github.com/MirandaSls?tab=repositories">Repositórios ↗</a>
 </p>
@@ -27,6 +28,13 @@ Desenhei wireframes e implementei o frontend em Flutter para uma plataforma de p
 ![Portal Hermes · Wireframes e frontend](./assets/hermes.svg)
 
 Trabalhei nos wireframes e no frontend de um portal para sellers acompanharem e gerenciarem suas operações.
+
+## Atividade e linguagens
+
+<p align="center">
+  <img src="./assets/atividade.svg" width="366" alt="Calendário de 26 semanas até 28/11/2026: 1557 contribuições públicas em 91 dias ativos">
+  <a href="https://github.com/MirandaSls/koi-design"><img src="./assets/linguagens-koi.svg" width="366" alt="Distribuição de linguagens no Koi: TypeScript, JavaScript, CSS e outras"></a>
+</p>
 
 ## Ferramentas
 
