@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="44" viewBox="0 0 154 44">
+ <rect x="1" y="1" width="152" height="42" rx="10" fill="#12313c" stroke="#427381"/>
+ <g transform="translate(6 6)" fill="none" stroke="#91ddda" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="8" width="20" height="16" rx="4"/><path d="m11 13 3 3-3 3m6 0h4"/></g>
+ <text x="43" y="27" fill="#f0faf9" font-size="12" font-weight="600" font-family="system-ui, sans-serif">Agentes de código</text>
+</svg>

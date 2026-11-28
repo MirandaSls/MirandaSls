@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="44" viewBox="0 0 154 44">
+ <rect x="1" y="1" width="152" height="42" rx="10" fill="#12313c" stroke="#427381"/>
+ <g transform="translate(6 6)" fill="none" stroke="#91ddda" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 17 10-11h7L12 20zm6 5 5-5h7l-8 9z"/></g>
+ <text x="43" y="27" fill="#f0faf9" font-size="12" font-weight="600" font-family="system-ui, sans-serif">Flutter</text>
+</svg>
