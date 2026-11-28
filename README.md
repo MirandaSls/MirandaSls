@@ -2,18 +2,30 @@
   <img src="./oceano.png" alt="Ondas suaves em aquarela, em tons de azul e verde-água" width="100%">
 </p>
 
-<h1 align="center">Oi, eu sou Arthur</h1>
+<h1 align="center">Oi, eu sou Arthur Miranda</h1>
 
-<p align="center"><em>Desenvolvimento backend e integração de sistemas</em></p>
+<p align="center"><em>Frontend Designer · AI Engineer</em></p>
 
 ## Sobre mim
 
-Trabalho com C# e Java, com foco em desenvolvimento backend e integração de sistemas. Também tenho experiência com automação de bancos de dados e com ASP.NET e Entity Framework Core.
+Desenho interfaces e implemento o frontend. Meu trabalho vai dos wireframes à interface funcional, com atenção à navegação, aos componentes e aos detalhes de interação. Em IA, desenvolvo ferramentas e skills que ajudam agentes de código a trabalhar com as regras de um design system.
 
-Em um projeto de middleware, conectei duas APIs e trabalhei com processamento assíncrono, normalização de dados e expressões regulares para mapear informações entre os sistemas.
+## Projetos em destaque
 
-Busco minha primeira oportunidade profissional como desenvolvedor backend.
+### [Koi](https://github.com/MirandaSls/koi-design)
 
-## Tecnologias
+Ferramenta de design que mantém telas, fluxos e design systems no próprio código. Desenvolvo skills para que agentes como Claude Code, Codex e Cursor possam construir e revisar interfaces seguindo as regras do produto.
 
-C# · ASP.NET · Entity Framework Core · Java · Spring · JavaScript · MySQL · Git
+### PsiHub
+
+Plataforma web e mobile que conecta psicólogos e pacientes por meio de perfis profissionais, busca e agendamento. Trabalhei nos wireframes e no frontend em Flutter.
+
+### Portal Hermes
+
+Portal para sellers acompanharem e gerenciarem suas operações. Trabalhei nos wireframes e no frontend, traduzindo necessidades operacionais em fluxos e telas.
+
+## Como trabalho
+
+- **Design de interfaces** — Wireframes, fluxos de navegação e design systems.
+- **Frontend** — Implementação de telas e componentes, com Flutter no PsiHub.
+- **Engenharia de IA** — Skills para agentes de código e fluxos de construção e revisão de interfaces.
