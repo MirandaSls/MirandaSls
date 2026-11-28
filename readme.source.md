@@ -47,6 +47,12 @@ Desenho interfaces, dos wireframes ao frontend. Também desenvolvo skills para a
 
 ## Atividade e linguagens
 
+| Commits públicos | Projetos públicos | Visitas ao perfil |
+| ---: | ---: | --- |
+| **215** | **17** | <img src="https://komarev.com/ghpvc/?username=MirandaSls&amp;label=Visitas&amp;color=316b79" alt="Contador de visitas ao perfil"> |
+
+<sub>Commits indexados pela busca do GitHub em 28/11/2026. Projetos públicos próprios, excluindo forks e este README. Visitas são carregamentos registrados pelo Komarev, incluindo recargas.</sub>
+
 **Contribuições no GitHub**\
 1.557 contribuições em 91 dias ativos. O dia mais ativo teve 115 contribuições.
 
@@ -240,52 +246,77 @@ Desenho interfaces, dos wireframes ao frontend. Também desenvolvo skills para a
 
 <sub>26 semanas até 28/11/2026 · Pontos maiores indicam dias com atividade.</sub>
 
-**Linguagens do Koi**
+**Linguagens dos projetos públicos**
 
-```aura width=332 height=40
-<svg width="332" height="40" viewBox="0 0 332 40">
-<rect x="6.00" y="12" width="185.92" height="8" fill="#4d9292"/>
-<rect x="191.92" y="12" width="103.68" height="8" fill="#79aaa3"/>
-<rect x="295.60" y="12" width="27.52" height="8" fill="#bf795e"/>
-<rect x="323.12" y="12" width="2.88" height="8" fill="#a5836b"/>
-<path d="M6 29v6" stroke="#79aaa3"/>
-<path d="M22 29v3" stroke="#79aaa3"/>
-<path d="M38 29v3" stroke="#79aaa3"/>
-<path d="M54 29v3" stroke="#79aaa3"/>
-<path d="M70 29v3" stroke="#79aaa3"/>
-<path d="M86 29v6" stroke="#79aaa3"/>
-<path d="M102 29v3" stroke="#79aaa3"/>
-<path d="M118 29v3" stroke="#79aaa3"/>
-<path d="M134 29v3" stroke="#79aaa3"/>
-<path d="M150 29v3" stroke="#79aaa3"/>
-<path d="M166 29v6" stroke="#79aaa3"/>
-<path d="M182 29v3" stroke="#79aaa3"/>
-<path d="M198 29v3" stroke="#79aaa3"/>
-<path d="M214 29v3" stroke="#79aaa3"/>
-<path d="M230 29v3" stroke="#79aaa3"/>
-<path d="M246 29v6" stroke="#79aaa3"/>
-<path d="M262 29v3" stroke="#79aaa3"/>
-<path d="M278 29v3" stroke="#79aaa3"/>
-<path d="M294 29v3" stroke="#79aaa3"/>
-<path d="M310 29v3" stroke="#79aaa3"/>
-<path d="M326 29v6" stroke="#79aaa3"/>
+```aura width=436 height=36
+<svg width="436" height="36" viewBox="0 0 436 36">
+<rect x="6.000" y="8" width="143.559" height="12" fill="#4d9292"/>
+<rect x="149.559" y="8" width="83.114" height="12" fill="#79aaa3"/>
+<rect x="232.672" y="8" width="80.830" height="12" fill="#bf795e"/>
+<rect x="313.502" y="8" width="41.532" height="12" fill="#a5836b"/>
+<rect x="355.034" y="8" width="27.100" height="12" fill="#7197ac"/>
+<rect x="382.134" y="8" width="24.246" height="12" fill="#9186a6"/>
+<rect x="406.380" y="8" width="23.620" height="12" fill="#657078"/>
+<path d="M6 26v6" stroke="#79aaa3"/>
+<path d="M22 26v3" stroke="#79aaa3"/>
+<path d="M38 26v3" stroke="#79aaa3"/>
+<path d="M54 26v3" stroke="#79aaa3"/>
+<path d="M70 26v3" stroke="#79aaa3"/>
+<path d="M86 26v6" stroke="#79aaa3"/>
+<path d="M102 26v3" stroke="#79aaa3"/>
+<path d="M118 26v3" stroke="#79aaa3"/>
+<path d="M134 26v3" stroke="#79aaa3"/>
+<path d="M150 26v3" stroke="#79aaa3"/>
+<path d="M166 26v6" stroke="#79aaa3"/>
+<path d="M182 26v3" stroke="#79aaa3"/>
+<path d="M198 26v3" stroke="#79aaa3"/>
+<path d="M214 26v3" stroke="#79aaa3"/>
+<path d="M230 26v3" stroke="#79aaa3"/>
+<path d="M246 26v6" stroke="#79aaa3"/>
+<path d="M262 26v3" stroke="#79aaa3"/>
+<path d="M278 26v3" stroke="#79aaa3"/>
+<path d="M294 26v3" stroke="#79aaa3"/>
+<path d="M310 26v3" stroke="#79aaa3"/>
+<path d="M326 26v6" stroke="#79aaa3"/>
+<path d="M342 26v3" stroke="#79aaa3"/>
+<path d="M358 26v3" stroke="#79aaa3"/>
+<path d="M374 26v3" stroke="#79aaa3"/>
+<path d="M390 26v3" stroke="#79aaa3"/>
+<path d="M406 26v6" stroke="#79aaa3"/>
+<path d="M422 26v3" stroke="#79aaa3"/>
 </svg>
 ```
 
-
-<sub>TypeScript 58,1% · JavaScript 32,4% · CSS 8,6% · Outras 0,9%. Percentuais por bytes no repositório.</sub>
+<sub>TypeScript 33,9% · HTML 19,6% · JavaScript 19,1% · TeX 9,8% · Java 6,4% · CSS 5,7% · Outras 5,6%. Percentuais por bytes nos 17 projetos públicos próprios.</sub>
 
 ## Ferramentas
 
-```aura width=264 height=36
-<svg width="264" height="36" viewBox="0 0 264 36">
-  <path d="M4 28h248" stroke="#79aaa3" strokeWidth="1" opacity=".65"/>
-  <g fill="none" stroke="#437e82" strokeWidth="1.6" strokeLinejoin="round" strokeLinecap="round">
-    <rect x="10" y="5" width="24" height="17" rx="1"/><path d="M10 10h24m-16 0v12"/>
-    <path d="m84 15 10-11h6L88 17zm8 5 6-6h6l-8 9z"/>
-    <rect x="155" y="4" width="24" height="20" rx="1"/><path d="M159 10h7m-3 0v8m12-8h-5v4h5v4h-5"/>
-    <path d="m225 13 5 5-5 5m11 0h9m-27-18h31"/>
-  </g>
-</svg>
-```
-Wireframes · Flutter · TypeScript · Claude Code · Codex · Cursor
+**Linguagens**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="Java" title="Java" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dart/dart-original.svg" alt="Dart" title="Dart" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" alt="HTML" title="HTML" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" alt="CSS" title="CSS" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/latex/latex-original.svg" alt="LaTeX" title="LaTeX" width="36" height="36">
+</p>
+
+**Frameworks e ferramentas**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/flutter/flutter-original.svg" alt="Flutter" title="Flutter" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/spring/spring-original.svg" alt="Spring" title="Spring" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET e Entity Framework Core" title="ASP.NET e Entity Framework Core" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/visualstudio/visualstudio-original.svg" alt="Visual Studio" title="Visual Studio" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/intellij/intellij-original.svg" alt="IntelliJ IDEA" title="IntelliJ IDEA" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nuget/nuget-original.svg" alt="NuGet" title="NuGet" width="36" height="36">
+</p>
+
+Wireframes · Claude Code · Codex · Cursor
