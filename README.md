@@ -19,6 +19,12 @@
 
 <p align="center"><sub>DarkOrbs · <a href="https://github.com/collectioneur/readme-aura">readme-aura, de collectioneur</a></sub></p>
 
+<p align="center"><strong>Arquitetura de sistemas escaláveis · Infraestrutura · DevOps</strong></p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MirandaSls&amp;label=Visitas&amp;color=316b79" alt="Contador de visitas ao perfil">
+</p>
+
 <details>
 <summary>Projetos, atividade e ferramentas</summary>
 
@@ -47,11 +53,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MirandaSls&amp;label=Visitas&amp;color=316b79" alt="Contador de visitas ao perfil">
-</p>
-
-<p align="center">
-  <sub>Commits indexados pela busca do GitHub em 28/11/2026. Projetos públicos próprios, excluindo forks e este README. Visitas são carregamentos registrados pelo Komarev, incluindo recargas.</sub>
+  <sub>Commits indexados pela busca do GitHub em 28/11/2026. Projetos públicos próprios, excluindo forks e este README. O contador no topo registra carregamentos do perfil pelo Komarev, incluindo recargas.</sub>
 </p>
 
 <p align="center">
