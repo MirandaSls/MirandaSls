@@ -1,24 +1,20 @@
 <p align="center">
-  <img src="./oceano.png" alt="Ondas suaves em aquarela em tons de azul e verde-água" width="100%">
+  <img src="./assets/visual/abertura.svg" alt="Arthur Miranda, Frontend Designer e AI Engineer" width="760">
 </p>
 
-<h1 align="center">Arthur Miranda</h1>
+<p align="center">
+  <img src="./assets/visual/apresentacao.svg" alt="Do wireframe à interface. Trabalho com design systems e crio skills para agentes de código." width="760">
+</p>
 
-<p align="center"><strong>Frontend Designer · AI Engineer</strong></p>
+<p align="center">
+  <a href="https://github.com/MirandaSls?tab=repositories"><img src="https://img.shields.io/badge/GitHub-193943?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositórios do Arthur no GitHub"></a>
+  <a href="https://www.linkedin.com/in/mdzv"><img src="https://img.shields.io/static/v1?message=LinkedIn&amp;logo=linkedin&amp;label=&amp;color=316b79&amp;logoColor=white&amp;style=for-the-badge" alt="Arthur Miranda no LinkedIn"></a>
+</p>
 
 <p align="center">
   <a href="#projetos-selecionados">Projetos</a> ·
   <a href="#atividade-e-linguagens">Atividade</a> ·
-  <a href="#ferramentas">Ferramentas</a> ·
-  <a href="https://github.com/MirandaSls?tab=repositories">Repositórios ↗</a>
-</p>
-
-<p align="center">
-  Desenho interfaces, dos wireframes ao frontend. Também desenvolvo skills para agentes de código construírem e revisarem interfaces seguindo as regras do design system.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mdzv"><img src="https://img.shields.io/static/v1?message=LinkedIn&amp;logo=linkedin&amp;label=&amp;color=316b79&amp;logoColor=white&amp;style=for-the-badge" alt="Arthur Miranda no LinkedIn"></a>
+  <a href="#ferramentas">Ferramentas</a>
 </p>
 
 <h2 align="center" id="projetos-selecionados">Projetos selecionados</h2>
@@ -101,5 +97,5 @@
 </p>
 
 <p align="center">
-  Wireframes · Claude Code · Codex · Cursor
+  <img src="./assets/visual/fluxo-de-trabalho.svg" alt="Wireframes, Claude Code, Codex e Cursor" width="520">
 </p>

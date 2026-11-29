@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="80" viewBox="0 0 520 80">
+<rect x="1" y="1" width="518" height="78" rx="12" fill="#e6eee7" stroke="#a8c1b8"/>
+<path d="M130 13v54m130-54v54m130-54v54" stroke="#acc4b9"/>
+<g transform="translate(49 11)" stroke="#316b70" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="4" width="24" height="23" rx="4"/><path d="M4 11h24m-16 0v16m4-11h8m-8 5h5"/></g>
+<text x="65" y="61" fill="#23474a" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="600">Wireframes</text>
+<g transform="translate(179 11)" stroke="#316b70" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M16 3v26M3 16h26M7 7l18 18M25 7 7 25M11 4l10 24M4 21 28 11"/></g>
+<text x="195" y="61" fill="#23474a" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="600">Claude Code</text>
+<g transform="translate(309 11)" stroke="#316b70" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><rect x="3.5" y="5" width="25" height="22" rx="5"/><path d="m9 12 4 4-4 4m7 0h7"/></g>
+<text x="325" y="61" fill="#23474a" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="600">Codex</text>
+<g transform="translate(439 11)" stroke="#316b70" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="m6 4 20 13-9 2-4 8zM17 19l7 9"/></g>
+<text x="455" y="61" fill="#23474a" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="600">Cursor</text>
+</svg>
