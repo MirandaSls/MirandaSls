@@ -15,6 +15,10 @@
 </p>
 
 <p align="center">
+  <img src="./assets/visual/visitas-ao-perfil.svg" alt="Visitas ao perfil" width="800" height="76">
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=MirandaSls&amp;label=Visitas+ao+perfil&amp;color=29606a&amp;style=for-the-badge" alt="Contador de visitas ao perfil">
 </p>
 
