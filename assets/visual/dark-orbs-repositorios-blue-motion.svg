@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="38" viewBox="0 0 128 38">
+<defs>
+  <filter id="blue-white-palette" color-interpolation-filters="sRGB">
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer>
+      <feFuncR type="table" tableValues="0.025 0.10 0.31 0.68 1"/>
+      <feFuncG type="table" tableValues="0.047 0.18 0.49 0.81 1"/>
+      <feFuncB type="table" tableValues="0.095 0.34 0.77 0.97 1"/>
+    </feComponentTransfer>
+  </filter>
+</defs>
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .profile-entry {
+      animation: profile-appear 520ms cubic-bezier(.16, 1, .3, 1) 385ms both;
+    }
+  }
+  @keyframes profile-appear {
+    from { opacity: .18; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+<g class="profile-entry" filter="url(#blue-white-palette)">
+
+  <rect x="1" y="1" width="126" height="36" rx="18" fill="#14171f" stroke="#daa9cb" stroke-opacity=".8"/>
+  <circle cx="19" cy="19" r="8" fill="#daa9cb"/>
+  <text x="19" y="22" fill="#14171f" text-anchor="middle" font-size="9" font-weight="700" font-family="system-ui,sans-serif">↗</text>
+  <text x="33" y="23" fill="#f4f4f6" font-size="13" font-weight="600" font-family="system-ui,sans-serif">Repositórios</text>
+</g>
+</svg>
