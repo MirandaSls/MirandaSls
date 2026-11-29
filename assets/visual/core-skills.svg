@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="168" viewBox="0 0 800 168" role="img" aria-labelledby="title">
+  <title id="title">Core Skills: Frontend, Backend, Design Systems, AI Agents, Scalable Systems Architecture, Infrastructure, DevOps</title>
+  <defs>
+    <radialGradient id="green" cx="12%" cy="82%" r="54%">
+      <stop stop-color="#20352b"/><stop offset="1" stop-color="#20352b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet" cx="24%" cy="0%" r="45%">
+      <stop stop-color="#241d33"/><stop offset="1" stop-color="#241d33" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue" cx="83%" cy="94%" r="44%">
+      <stop stop-color="#162636"/><stop offset="1" stop-color="#162636" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rose" cx="95%" cy="9%" r="40%">
+      <stop stop-color="#2b1820"/><stop offset="1" stop-color="#2b1820" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="168" rx="20" fill="#0a0a0e"/>
+  <rect width="800" height="168" rx="20" fill="url(#green)"/>
+  <rect width="800" height="168" rx="20" fill="url(#violet)"/>
+  <rect width="800" height="168" rx="20" fill="url(#blue)"/>
+  <rect width="800" height="168" rx="20" fill="url(#rose)"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-size="13" letter-spacing=".4" fill="#b9b9c2">
+    <text x="400" y="42" font-size="11" letter-spacing="4">CORE SKILLS</text>
+    <rect x="186" y="61" width="90" height="30" rx="15" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".13"/>
+    <text x="231" y="80">Frontend</text>
+    <rect x="286" y="61" width="90" height="30" rx="15" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".13"/>
+    <text x="331" y="80">Backend</text>
+    <rect x="386" y="61" width="128" height="30" rx="15" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".13"/>
+    <text x="450" y="80">Design Systems</text>
+    <rect x="524" y="61" width="90" height="30" rx="15" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".13"/>
+    <text x="569" y="80">AI Agents</text>
+    <rect x="172.5" y="101" width="232" height="30" rx="15" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".13"/>
+    <text x="288.5" y="120">Scalable Systems Architecture</text>
+    <rect x="414.5" y="101" width="125" height="30" rx="15" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".13"/>
+    <text x="477" y="120">Infrastructure</text>
+    <rect x="549.5" y="101" width="78" height="30" rx="15" fill="#fff" fill-opacity=".045" stroke="#fff" stroke-opacity=".13"/>
+    <text x="588.5" y="120">DevOps</text>
+  </g>
+</svg>
