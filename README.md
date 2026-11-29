@@ -10,21 +10,13 @@
 <img src="./assets/aura/readme-aura-component-2-3bc1998e.svg" alt="Stack: TypeScript, JavaScript, Flutter, Dart, Java, C#, HTML, CSS, Claude Code, Codex e Cursor" width="800" height="200" />
 </p>
 
-<div align="center">
-  <table>
-    <tbody>
-      <tr>
-        <td align="center" width="760">
-          <br>
-          <strong>Arquitetura de sistemas escaláveis · Infraestrutura · DevOps</strong>
-          <br><br>
-          <img src="https://komarev.com/ghpvc/?username=MirandaSls&amp;label=Visitas&amp;color=316b79" alt="Contador de visitas ao perfil">
-          <br><br>
-        </td>
-      </tr>
-    </tbody>
-  </table>
-</div>
+<p align="center">
+  <img src="./assets/visual/areas-de-atuacao.svg" alt="Arquitetura de sistemas escaláveis · Infraestrutura · DevOps" width="800" height="128">
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MirandaSls&amp;label=Visitas&amp;color=316b79" alt="Contador de visitas ao perfil">
+</p>
 
 <p align="center">
   <a href="https://github.com/MirandaSls"><img src="./assets/visual/dark-orbs-github.svg" alt="GitHub"></a>
