@@ -134,7 +134,7 @@
     <div style={{ position: 'relative', display: 'flex', flex: 1, background: '#101722', borderRadius: 16, overflow: 'hidden', alignItems: 'center', justifyContent: 'center' }}>
       <div style={{ position: 'relative', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
         <span style={{ fontSize: 32, fontWeight: 700, color: '#ffffff' }}>⭐</span>
-        <span style={{ fontSize: 11, color: 'rgba(255,255,255,0.4)', letterSpacing: 2, textTransform: 'uppercase', marginTop: 4 }}>engenharia de IA</span>
+        <span style={{ fontSize: 11, color: 'rgba(255,255,255,0.4)', letterSpacing: 2, textTransform: 'uppercase', marginTop: 4 }}>AI engineering</span>
       </div>
     </div>
   </div>

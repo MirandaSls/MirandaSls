@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<img src="./assets/aura/readme-aura-component-1-f9e7bb2d.svg" alt="Do wireframe à interface. Design systems e engenharia de IA." width="800" height="220" />
+<img src="./assets/aura/readme-aura-component-1-17b17a71.svg" alt="Do wireframe à interface. Design Systems and AI Engineering." width="800" height="220" />
 </p>
 
 <p align="center">
