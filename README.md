@@ -17,8 +17,6 @@
   <a href="https://github.com/MirandaSls?tab=repositories"><img src="./assets/visual/dark-orbs-repositorios.svg" alt="Repositórios"></a>
 </p>
 
-<p align="center"><sub>DarkOrbs · <a href="https://github.com/collectioneur/readme-aura">readme-aura, de collectioneur</a></sub></p>
-
 <p align="center"><strong>Arquitetura de sistemas escaláveis · Infraestrutura · DevOps</strong></p>
 
 <p align="center">
