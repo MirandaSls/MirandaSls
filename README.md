@@ -1,9 +1,9 @@
 <p align="center">
-<img src="./assets/aura/readme-aura-component-0-9adaa9ff-blue-motion.svg" alt="Arthur Miranda · Frontend Designer e AI Engineer" width="800" height="360" />
+<img src="./assets/aura/readme-aura-component-0-9adaa9ff-blue-fade.svg" alt="Arthur Miranda · Frontend Designer e AI Engineer" width="800" height="360" />
 </p>
 
 <p align="center">
-<img src="./assets/aura/readme-aura-component-1-17b17a71-blue-motion.svg" alt="Do wireframe à interface. Design Systems and AI Engineering." width="800" height="220" />
+<img src="./assets/aura/readme-aura-component-1-17b17a71-blue-static.svg" alt="Do wireframe à interface. Design Systems and AI Engineering." width="800" height="220" />
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-<img src="./assets/aura/readme-aura-component-2-3bc1998e-blue-motion.svg" alt="Stack: TypeScript, JavaScript, Flutter, Dart, Java, C#, HTML, CSS, Claude Code, Codex e Cursor" width="800" height="200" />
+<img src="./assets/aura/readme-aura-component-2-3bc1998e-blue-fade.svg" alt="Stack: TypeScript, JavaScript, Flutter, Dart, Java, C#, HTML, CSS, Claude Code, Codex e Cursor" width="800" height="200" />
 </p>
 
 <p align="center">
