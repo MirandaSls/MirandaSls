@@ -13,11 +13,17 @@
   <a href="https://github.com/MirandaSls?tab=repositories">Repositórios ↗</a>
 </p>
 
-Desenho interfaces, dos wireframes ao frontend. Também desenvolvo skills para agentes de código construírem e revisarem interfaces seguindo as regras do design system.
+<p align="center">
+  Desenho interfaces, dos wireframes ao frontend. Também desenvolvo skills para agentes de código construírem e revisarem interfaces seguindo as regras do design system.
+</p>
 
-## Projetos selecionados
+<p align="center">
+  <a href="https://www.linkedin.com/in/mdzv"><img src="https://img.shields.io/static/v1?message=LinkedIn&amp;logo=linkedin&amp;label=&amp;color=316b79&amp;logoColor=white&amp;style=for-the-badge" alt="Arthur Miranda no LinkedIn"></a>
+</p>
 
-```aura width=720 height=88
+<h2 align="center" id="projetos-selecionados">Projetos selecionados</h2>
+
+```aura width=720 height=88 inline align=center
 <svg width="720" height="88" viewBox="0 0 720 88">
 <path d="M20 64C89 52 139 76 238 64S368 52 478 64 624 75 700 62" stroke="#65999a" strokeWidth="1" fill="none"/>
 <path d="M20 72C90 60 148 80 238 72S374 58 478 72 627 84 700 70" stroke="#8ab1aa" strokeWidth="1" opacity=".55" fill="none"/>
@@ -45,18 +51,26 @@ Desenho interfaces, dos wireframes ao frontend. Também desenvolvo skills para a
 
 *Wireframes e frontend.* Trabalhei nos wireframes e no frontend de um portal para sellers acompanharem e gerenciarem suas operações.
 
-## Atividade e linguagens
+<h2 align="center" id="atividade-e-linguagens">Atividade e linguagens</h2>
 
-![215 commits públicos e 17 projetos públicos](./assets/visual/indicadores.svg)
+<p align="center">
+  <img src="./assets/visual/indicadores.svg" alt="215 commits públicos e 17 projetos públicos">
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=MirandaSls&amp;label=Visitas&amp;color=316b79" alt="Contador de visitas ao perfil">
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MirandaSls&amp;label=Visitas&amp;color=316b79" alt="Contador de visitas ao perfil">
+</p>
 
-<sub>Commits indexados pela busca do GitHub em 28/11/2026. Projetos públicos próprios, excluindo forks e este README. Visitas são carregamentos registrados pelo Komarev, incluindo recargas.</sub>
+<p align="center">
+  <sub>Commits indexados pela busca do GitHub em 28/11/2026. Projetos públicos próprios, excluindo forks e este README. Visitas são carregamentos registrados pelo Komarev, incluindo recargas.</sub>
+</p>
 
-**Contribuições no GitHub**\
-1.557 contribuições em 91 dias ativos. O dia mais ativo teve 115 contribuições.
+<p align="center">
+  <strong>Contribuições no GitHub</strong><br>
+  1.557 contribuições em 91 dias ativos. O dia mais ativo teve 115 contribuições.
+</p>
 
-```aura width=328 height=100
+```aura width=328 height=100 inline align=center
 <svg width="328" height="100" viewBox="0 0 328 100">
 <circle cx="12" cy="14" r="3.4" fill="#729c9a" opacity="1"/>
 <circle cx="24" cy="14" r="3.4" fill="#729c9a" opacity="1"/>
@@ -244,11 +258,13 @@ Desenho interfaces, dos wireframes ao frontend. Também desenvolvo skills para a
 ```
 
 
-<sub>26 semanas até 28/11/2026 · Pontos maiores indicam dias com atividade.</sub>
+<p align="center">
+  <sub>26 semanas até 28/11/2026 · Pontos maiores indicam dias com atividade.</sub>
+</p>
 
-**Linguagens dos projetos públicos**
+<h3 align="center">Linguagens dos projetos públicos</h3>
 
-```aura width=436 height=36
+```aura width=436 height=36 inline align=center
 <svg width="436" height="36" viewBox="0 0 436 36">
 <rect x="6.000" y="8" width="143.559" height="12" fill="#4d9292"/>
 <rect x="149.559" y="8" width="83.114" height="12" fill="#79aaa3"/>
@@ -287,16 +303,34 @@ Desenho interfaces, dos wireframes ao frontend. Também desenvolvo skills para a
 </svg>
 ```
 
-<sub>TypeScript 33,9% · HTML 19,6% · JavaScript 19,1% · TeX 9,8% · Java 6,4% · CSS 5,7% · Outras 5,6%. Percentuais por bytes nos 17 projetos públicos próprios.</sub>
+<p align="center">
+  <sub>TypeScript 33,9% · HTML 19,6% · JavaScript 19,1% · TeX 9,8% · Java 6,4% · CSS 5,7% · Outras 5,6%. Percentuais por bytes nos 17 projetos públicos próprios.</sub>
+</p>
 
-## Ferramentas
+<h3 align="center">Atividade recente e colaboração</h3>
 
-**Linguagens**
+<p align="center">
+  <a href="https://github.com/MirandaSls?tab=overview"><img src="https://github-readme-activity-graph.profile-readme-generator.com/graph?username=MirandaSls&amp;bg_color=12313c&amp;color=d4eeea&amp;line=8ee3d4&amp;point=ebac94&amp;area=true&amp;area_color=538c89&amp;hide_border=true&amp;custom_title=Atividade%20recente" alt="Gráfico de atividade recente de Arthur Miranda no GitHub" width="760"></a>
+</p>
 
-![C#, Java, JavaScript, TypeScript, Python, Dart, HTML, CSS, LaTeX](./assets/visual/linguagens.svg)
+<p align="center">
+  <img src="https://github-readme-stats.profile-readme-generator.com/api?username=MirandaSls&amp;hide=commits,contribs,rank&amp;show_icons=true&amp;bg_color=12313c&amp;title_color=8ee3d4&amp;text_color=d4eeea&amp;icon_color=ebac94&amp;hide_border=true&amp;custom_title=Colabora%C3%A7%C3%A3o%20p%C3%BAblica" alt="Estatísticas públicas de colaboração no GitHub: estrelas, pull requests e issues">
+</p>
 
-**Frameworks e ferramentas**
+<h2 align="center" id="ferramentas">Ferramentas</h2>
 
-![Flutter, Spring, ASP.NET e Entity Framework Core, MySQL, Git, Visual Studio, IntelliJ IDEA, VS Code, NuGet](./assets/visual/ferramentas.svg)
+<h3 align="center">Linguagens</h3>
 
-Wireframes · Claude Code · Codex · Cursor
+<p align="center">
+  <img src="./assets/visual/linguagens.svg" alt="C#, Java, JavaScript, TypeScript, Python, Dart, HTML, CSS, LaTeX">
+</p>
+
+<h3 align="center">Frameworks e ferramentas</h3>
+
+<p align="center">
+  <img src="./assets/visual/ferramentas.svg" alt="Flutter, Spring, ASP.NET e Entity Framework Core, MySQL, Git, Visual Studio, IntelliJ IDEA, VS Code, NuGet">
+</p>
+
+<p align="center">
+  Wireframes · Claude Code · Codex · Cursor
+</p>
