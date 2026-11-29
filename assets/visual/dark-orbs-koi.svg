@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="38" viewBox="0 0 108 38">
+  <rect x="1" y="1" width="106" height="36" rx="18" fill="#14171f" stroke="#8ed1bb" stroke-opacity=".8"/>
+  <circle cx="19" cy="19" r="8" fill="#8ed1bb"/>
+  <text x="19" y="22" fill="#14171f" text-anchor="middle" font-size="9" font-weight="700" font-family="system-ui,sans-serif">K</text>
+  <text x="33" y="23" fill="#f4f4f6" font-size="13" font-weight="600" font-family="system-ui,sans-serif">Koi</text>
+</svg>

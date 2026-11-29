@@ -1,26 +1,31 @@
 <p align="center">
-  <img src="./assets/visual/abertura.svg" alt="Arthur Miranda, Frontend Designer e AI Engineer" width="760">
+<img src="./assets/aura/readme-aura-component-0-9adaa9ff.svg" alt="Arthur Miranda · Frontend Designer e AI Engineer" width="800" height="360" />
 </p>
 
 <p align="center">
-  <img src="./assets/visual/apresentacao.svg" alt="Do wireframe à interface. Trabalho com design systems e crio skills para agentes de código." width="760">
+<img src="./assets/aura/readme-aura-component-1-f9e7bb2d.svg" alt="Do wireframe à interface. Design systems e engenharia de IA." width="800" height="220" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/MirandaSls?tab=repositories"><img src="https://img.shields.io/badge/GitHub-193943?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositórios do Arthur no GitHub"></a>
-  <a href="https://www.linkedin.com/in/mdzv"><img src="https://img.shields.io/static/v1?message=LinkedIn&amp;logo=linkedin&amp;label=&amp;color=316b79&amp;logoColor=white&amp;style=for-the-badge" alt="Arthur Miranda no LinkedIn"></a>
+<img src="./assets/aura/readme-aura-component-2-3bc1998e.svg" alt="Stack: TypeScript, JavaScript, Flutter, Dart, Java, C#, HTML, CSS, Claude Code, Codex e Cursor" width="800" height="200" />
 </p>
 
 <p align="center">
-  <a href="#projetos-selecionados">Projetos</a> ·
-  <a href="#atividade-e-linguagens">Atividade</a> ·
-  <a href="#ferramentas">Ferramentas</a>
+  <a href="https://github.com/MirandaSls"><img src="./assets/visual/dark-orbs-github.svg" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/mdzv"><img src="./assets/visual/dark-orbs-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://github.com/MirandaSls/koi-design"><img src="./assets/visual/dark-orbs-koi.svg" alt="Koi"></a>
+  <a href="https://github.com/MirandaSls?tab=repositories"><img src="./assets/visual/dark-orbs-repositorios.svg" alt="Repositórios"></a>
 </p>
+
+<p align="center"><sub>DarkOrbs · <a href="https://github.com/collectioneur/readme-aura">readme-aura, de collectioneur</a></sub></p>
+
+<details>
+<summary>Projetos, atividade e ferramentas</summary>
 
 <h2 align="center" id="projetos-selecionados">Projetos selecionados</h2>
 
 <p align="center">
-<img src="./assets/aura/readme-aura-component-0-f5bdf045.svg" alt="" width="720" height="88" />
+<img src="./assets/aura/readme-aura-component-3-f5bdf045.svg" width="720" height="88" />
 </p>
 
 ### [Koi](https://github.com/MirandaSls/koi-design)
@@ -55,7 +60,7 @@
 </p>
 
 <p align="center">
-<img src="./assets/aura/readme-aura-component-1-124229a5.svg" alt="Calendário de contribuições em pontos" width="328" height="100" />
+<img src="./assets/aura/readme-aura-component-4-124229a5.svg" width="328" height="100" />
 </p>
 
 <p align="center">
@@ -65,7 +70,7 @@
 <h3 align="center">Linguagens dos projetos públicos</h3>
 
 <p align="center">
-<img src="./assets/aura/readme-aura-component-2-c313a8a8.svg" alt="Distribuição das linguagens dos projetos públicos" width="436" height="36" />
+<img src="./assets/aura/readme-aura-component-5-c313a8a8.svg" width="436" height="36" />
 </p>
 
 <p align="center">
@@ -99,3 +104,5 @@
 <p align="center">
   <img src="./assets/visual/fluxo-de-trabalho.svg" alt="Wireframes, Claude Code, Codex e Cursor" width="520">
 </p>
+
+</details>
