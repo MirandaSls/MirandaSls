@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="76" viewBox="0 0 800 76" role="img" aria-labelledby="title">
+  <title id="title">Visitas ao perfil</title>
+  <defs>
+    <radialGradient id="green" cx="12%" cy="82%" r="54%">
+      <stop stop-color="#20352b"/><stop offset="1" stop-color="#20352b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet" cx="24%" cy="0%" r="45%">
+      <stop stop-color="#241d33"/><stop offset="1" stop-color="#241d33" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue" cx="83%" cy="94%" r="44%">
+      <stop stop-color="#162636"/><stop offset="1" stop-color="#162636" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rose" cx="95%" cy="9%" r="40%">
+      <stop stop-color="#2b1820"/><stop offset="1" stop-color="#2b1820" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="76" rx="20" fill="#0a0a0e"/>
+  <rect width="800" height="76" rx="20" fill="url(#green)"/>
+  <rect width="800" height="76" rx="20" fill="url(#violet)"/>
+  <rect width="800" height="76" rx="20" fill="url(#blue)"/>
+  <rect width="800" height="76" rx="20" fill="url(#rose)"/>
+  <text x="400" y="42" text-anchor="middle" fill="#b9b9c2" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="4">VISITAS AO PERFIL</text>
+</svg>
