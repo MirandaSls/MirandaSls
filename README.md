@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./assets/aura/readme-aura-component-0-9adaa9ff-blue-motion.svg" alt="Arthur Miranda · Frontend Designer e AI Engineer" width="800" height="360" />
+<img src="./assets/aura/readme-aura-component-0-9adaa9ff-blue-mar-calmo.svg" alt="Arthur Miranda · Frontend Designer e AI Engineer" width="800" height="360" />
 </p>
 
 <p align="center">
