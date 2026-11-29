@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/visual/areas-de-atuacao.svg" alt="Core Skills: Frontend, Backend, Design Systems, AI Agents, Scalable Systems Architecture, Infrastructure, DevOps" width="800" height="168">
+  <img src="./assets/visual/core-skills.svg" alt="Core Skills: Frontend, Backend, Design Systems, AI Agents, Scalable Systems Architecture, Infrastructure, DevOps" width="800" height="168">
 </p>
 
 <p align="center">
