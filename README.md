@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MirandaSls&amp;label=Visitas&amp;color=316b79" alt="Contador de visitas ao perfil">
+  <img src="https://komarev.com/ghpvc/?username=MirandaSls&amp;label=Visitas+ao+perfil&amp;color=29606a&amp;style=for-the-badge" alt="Contador de visitas ao perfil">
 </p>
 
 <p align="center">
