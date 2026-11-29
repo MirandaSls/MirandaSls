@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-<img src="./assets/aura/readme-aura-component-2-3bc1998e.svg" alt="Stack: TypeScript, JavaScript, Flutter, Dart, Java, C#, HTML, CSS, Claude Code, Codex e Cursor" width="800" height="200" />
+  <img src="./assets/visual/areas-de-atuacao.svg" alt="Core Skills: Frontend, Backend, Design Systems, AI Agents, Scalable Systems Architecture, Infrastructure, DevOps" width="800" height="168">
 </p>
 
 <p align="center">
-  <img src="./assets/visual/areas-de-atuacao.svg" alt="Arquitetura de sistemas escaláveis · Infraestrutura · DevOps" width="800" height="128">
+<img src="./assets/aura/readme-aura-component-2-3bc1998e.svg" alt="Stack: TypeScript, JavaScript, Flutter, Dart, Java, C#, HTML, CSS, Claude Code, Codex e Cursor" width="800" height="200" />
 </p>
 
 <p align="center">
