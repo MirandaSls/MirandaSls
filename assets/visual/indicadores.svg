@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414 92" width="414" height="92">
+  <title>215 commits públicos e 17 projetos públicos</title>
+  <rect x="1" y="1" width="412" height="90" rx="7" fill="#edf3ee" stroke="#94b2ac" />
+  <path d="M207 15v59M20 77h374" fill="none" stroke="#a4bcb5" />
+  <text x="20" y="47" fill="#163b40" font-size="36" font-family="Georgia,serif">215</text>
+  <text x="20" y="66" fill="#355b5f" font-size="13" font-family="system-ui,sans-serif">Commits públicos</text>
+  <text x="226" y="47" fill="#163b40" font-size="36" font-family="Georgia,serif">17</text>
+  <text x="226" y="66" fill="#355b5f" font-size="13" font-family="system-ui,sans-serif">Projetos públicos</text>
+</svg>
